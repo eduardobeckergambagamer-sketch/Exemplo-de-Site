@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia Exemplo | Cidade Exemplo - Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-V8b2fQp5kR9X7Hut0gP8kZfq5QYf9EkceROZTc7jQ3+8MV2ZXr1mIS6TmF5YAC9kkTFh4c8tGQw5F6SxDkI2KA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-Ho2ZNatcYkC5xF2sNaOE4EZWUyJMOIlnuAwxwgIKZ77yYO6JYt2xJtN2CRYn/DXtNsOxq+EZqeI2R0j5IfJbVg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/framer-motion@10.18.7/dist/framer-motion.umd.js"></script>
+</head>
+<body class="custom-scroll leading-relaxed text-slate-100">
+  <header class="sticky top-0 z-50 border-b border-gold/10 bg-black/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10">
+      <div class="flex items-center gap-3 text-sm uppercase tracking-[0.35em] text-slate-300">
+        <span class="text-gold">EXEMPLO</span>
+      </div>
+      <nav class="hidden items-center gap-8 text-sm uppercase text-slate-300 md:flex">
+        <a href="#sobre" class="transition hover:text-gold">Sobre</a>
+        <a href="#servicos" class="transition hover:text-gold">Serviços</a>
+        <a href="#galeria" class="transition hover:text-gold">Galeria</a>
+        <a href="#agendar" class="transition hover:text-gold">Agendar</a>
+      </nav>
+      <a href="#agendar" class="hidden rounded-full border border-gold/30 px-5 py-2 text-sm uppercase text-gold transition hover:bg-gold/10 md:inline-block">Agendar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-bg relative overflow-hidden">
+      <div class="hero-mask absolute inset-0"></div>
+      <div class="relative mx-auto flex min-h-[88vh] max-w-7xl flex-col justify-center px-6 py-24 text-center text-white md:px-10">
+        <div id="heroTilt" class="hero-tilt mx-auto max-w-3xl">
+          <div class="hero-tilt-inner">
+            <span class="hero-card-label">Corte Masculino</span>
+            <h1 class="hero-card-title font-cinzel text-4xl font-semibold leading-tight text-gold sm:text-5xl md:text-6xl xl:text-7xl gold-glow">Corte Masculino Premium</h1>
+            <p class="hero-card-copy mx-auto mt-6 max-w-2xl text-base text-slate-200 sm:text-lg md:text-xl">Serviço premium com acabamento perfeito, contorno definido e atmosfera de barbearia de alto padrão.</p>
+            <div class="hero-card-meta mt-6 inline-flex items-center gap-3 rounded-full border border-gold/20 bg-black/40 px-5 py-3 text-xs uppercase tracking-[0.24em] text-slate-200">45min • Estilo Exclusivo</div>
+            <div class="hero-card-actions mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <a href="#agendar" class="btn-gold hero-card-button inline-flex items-center justify-center rounded-full px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-950 shadow-xl transition duration-500 hover:-translate-y-1 hover:shadow-2xl">Agendar Agora</a>
+              <a href="https://wa.me/5541987864329?text=Quero%20ver%20os%20pre%C3%A7os%20de%20sites%20e%20seus%20tipos." target="_blank" rel="noreferrer" class="hero-secondary-button inline-flex items-center justify-center rounded-full border border-slate-500 px-8 py-4 text-sm uppercase tracking-[0.18em] text-slate-200 transition hover:border-gold hover:text-gold">Fale pelo WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="mt-16 flex flex-wrap items-center justify-center gap-4 text-xs uppercase tracking-[0.3em] text-slate-300 sm:gap-8" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+          <span class="rounded-full border border-slate-600/50 bg-black/40 px-4 py-2">Corte Clássico</span>
+          <span class="rounded-full border border-slate-600/50 bg-black/40 px-4 py-2">Barba Terapia</span>
+          <span class="rounded-full border border-slate-600/50 bg-black/40 px-4 py-2">Combo Completo</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="mx-auto max-w-7xl px-6 py-20 md:px-10">
+      <div class="grid gap-12 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+        <div data-aos="fade-right" data-aos-duration="1000" class="glass-panel rounded-[32px] border border-gold/20 p-8 shadow-[0_28px_80px_rgba(0,0,0,0.45)]">
+          <p class="text-sm uppercase tracking-[0.35em] text-gold">Sobre Nós</p>
+          <h2 class="mt-5 text-3xl font-cinzel font-semibold text-white sm:text-4xl">Tradição e estilo no coração da Cidade Exemplo.</h2>
+          <p class="mt-6 max-w-xl text-slate-300">Desde agosto de 2020, elevando a autoestima masculina na Cidade Exemplo. Nossa tradição une a tesoura clássica com o visagismo moderno, no coração da Localização Exemplo (Anexo ao Ponto Exemplo).</p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <span class="rounded-full border border-gold/40 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.25em] text-slate-200">Experiência Premium</span>
+            <span class="rounded-full border border-gold/40 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.25em] text-slate-200">Barbeiros Especializados</span>
+            <span class="rounded-full border border-gold/40 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.25em] text-slate-200">Ambiente Sofisticado</span>
+          </div>
+        </div>
+        <div data-aos="fade-left" data-aos-duration="1000" class="relative overflow-hidden rounded-[36px] bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 p-6 shadow-[0_35px_90px_rgba(0,0,0,0.55)]">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.14),_transparent_30%)]"></div>
+          <div class="relative grid gap-6 sm:grid-cols-2">
+            <div class="rounded-3xl border border-gold/20 bg-black/60 p-6 text-white shadow-[0_20px_50px_rgba(0,0,0,0.4)]">
+              <p class="text-xs uppercase tracking-[0.28em] text-gold">Localização</p>
+              <p class="mt-4 text-lg font-semibold">Localização Exemplo</p>
+              <p class="mt-2 text-sm text-slate-300">Anexo ao Ponto Exemplo, Cidade Exemplo</p>
+            </div>
+            <div class="rounded-3xl border border-gold/20 bg-black/60 p-6 text-white shadow-[0_20px_50px_rgba(0,0,0,0.4)]">
+              <p class="text-xs uppercase tracking-[0.28em] text-gold">Ambiente</p>
+              <p class="mt-4 text-lg font-semibold">Climatizado & Exclusivo</p>
+              <p class="mt-2 text-sm text-slate-300">Atmosfera premium para um serviço memorável.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="mx-auto max-w-7xl px-6 py-20 md:px-10">
+      <div class="text-center">
+        <p class="text-sm uppercase tracking-[0.35em] text-gold">Serviços</p>
+        <h2 class="mt-4 text-3xl font-cinzel font-semibold text-white sm:text-4xl">Detalhes que fazem a diferença</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-slate-300">Descubra nossa carta de serviços com acabamento impecável, estilo e conforto.</p>
+      </div>
+      <div class="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+        <article data-aos="fade-up" data-aos-duration="900" class="service-card glass-panel rounded-[32px] border border-gold/20 p-8 transition-transform duration-500 hover:border-gold/80 hover:shadow-[0_35px_90px_rgba(212,175,55,0.18)]">
+          <p class="text-sm uppercase tracking-[0.3em] text-gold">Corte Masculino</p>
+          <h3 class="mt-4 text-2xl font-semibold text-white">45min</h3>
+          <p class="mt-4 text-slate-300">Visagismo personalizado, degradê perfeito, clássico na tesoura.</p>
+          <p class="mt-6 text-xl font-semibold text-white">R$ [Valor]</p>
+        </article>
+        <article data-aos="fade-up" data-aos-duration="1000" data-aos-delay="80" class="service-card glass-panel rounded-[32px] border border-gold/20 p-8 transition-transform duration-500 hover:border-gold/80 hover:shadow-[0_35px_90px_rgba(212,175,55,0.18)]">
+          <p class="text-sm uppercase tracking-[0.3em] text-gold">Barba Terapia</p>
+          <h3 class="mt-4 text-2xl font-semibold text-white">30min</h3>
+          <p class="mt-4 text-slate-300">Toalha quente, essências, relaxamento e contorno na navalha.</p>
+          <p class="mt-6 text-xl font-semibold text-white">R$ [Valor]</p>
+        </article>
+        <article data-aos="fade-up" data-aos-duration="1100" data-aos-delay="160" class="service-card glass-panel rounded-[32px] border border-gold/20 p-8 transition-transform duration-500 hover:border-gold/80 hover:shadow-[0_35px_90px_rgba(212,175,55,0.18)]">
+          <p class="text-sm uppercase tracking-[0.3em] text-gold">Combo Exemplo</p>
+          <h3 class="mt-4 text-2xl font-semibold text-white">75min</h3>
+          <p class="mt-4 text-slate-300">Corte + Barba. A experiência completa.</p>
+          <p class="mt-6 text-xl font-semibold text-white">R$ [Valor]</p>
+        </article>
+        <article data-aos="fade-up" data-aos-duration="900" data-aos-delay="40" class="service-card glass-panel rounded-[32px] border border-gold/20 p-8 transition-transform duration-500 hover:border-gold/80 hover:shadow-[0_35px_90px_rgba(212,175,55,0.18)]">
+          <p class="text-sm uppercase tracking-[0.3em] text-gold">Acabamento</p>
+          <h3 class="mt-4 text-2xl font-semibold text-white">15min</h3>
+          <p class="mt-4 text-slate-300">Ajuste rápido de pezinho e contorno.</p>
+          <p class="mt-6 text-xl font-semibold text-white">R$ [Valor]</p>
+        </article>
+        <article data-aos="fade-up" data-aos-duration="1000" data-aos-delay="120" class="service-card glass-panel rounded-[32px] border border-gold/20 p-8 transition-transform duration-500 hover:border-gold/80 hover:shadow-[0_35px_90px_rgba(212,175,55,0.18)]">
+          <p class="text-sm uppercase tracking-[0.3em] text-gold">Sobrancelha</p>
+          <h3 class="mt-4 text-2xl font-semibold text-white">15min</h3>
+          <p class="mt-4 text-slate-300">Navalha ou pinça.</p>
+          <p class="mt-6 text-xl font-semibold text-white">R$ [Valor]</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeria" class="mx-auto max-w-7xl px-6 py-20 md:px-10">
+      <div class="text-center">
+        <p class="text-sm uppercase tracking-[0.35em] text-gold">Galeria</p>
+        <h2 class="mt-4 text-3xl font-cinzel font-semibold text-white sm:text-4xl">Nosso Trabalho, Seu Estilo</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-slate-300">Uma seleção de cortes, degradês e barbas alinhadas com acabamento Luxury.</p>
+      </div>
+      <div class="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <div data-aos="zoom-in" class="gallery-item relative overflow-hidden rounded-[28px] bg-slate-950 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+          <img src="https://images.unsplash.com/photo-1554118811-1e58a5d6f2b1?auto=format&fit=crop&w=900&q=80" alt="Estilo 1" class="h-72 w-full object-cover transition duration-500" />
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-transparent via-black/20 to-black/80 opacity-0 p-6 transition-all duration-500">
+            <p class="text-sm uppercase tracking-[0.28em] text-gold">Degradê</p>
+            <p class="mt-3 text-lg font-semibold text-white">Corte moderno e acabamento definido.</p>
+          </div>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="80" class="gallery-item relative overflow-hidden rounded-[28px] bg-slate-950 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="Estilo 2" class="h-72 w-full object-cover transition duration-500" />
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-transparent via-black/20 to-black/80 opacity-0 p-6 transition-all duration-500">
+            <p class="text-sm uppercase tracking-[0.28em] text-gold">Barba Alinhada</p>
+            <p class="mt-3 text-lg font-semibold text-white">Textura limpa com toque premium.</p>
+          </div>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="160" class="gallery-item relative overflow-hidden rounded-[28px] bg-slate-950 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+          <img src="https://images.unsplash.com/photo-1518674660708-0c2fdf84dba2?auto=format&fit=crop&w=900&q=80" alt="Estilo 3" class="h-72 w-full object-cover transition duration-500" />
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-transparent via-black/20 to-black/80 opacity-0 p-6 transition-all duration-500">
+            <p class="text-sm uppercase tracking-[0.28em] text-gold">Clássico</p>
+            <p class="mt-3 text-lg font-semibold text-white">Versatilidade e perícia no corte.</p>
+          </div>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="240" class="gallery-item relative overflow-hidden rounded-[28px] bg-slate-950 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="Estilo 4" class="h-72 w-full object-cover transition duration-500" />
+          <div class="gallery-overlay absolute inset-0 bg-gradient-to-b from-transparent via-black/20 to-black/80 opacity-0 p-6 transition-all duration-500">
+            <p class="text-sm uppercase tracking-[0.28em] text-gold">Luxury</p>
+            <p class="mt-3 text-lg font-semibold text-white">Detalhes que elevam seu visual.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-6 py-20 md:px-10">
+      <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+        <div>
+          <p class="text-sm uppercase tracking-[0.35em] text-gold">Diferenciais</p>
+          <h2 class="mt-4 text-3xl font-cinzel font-semibold text-white sm:text-4xl">Conforto e excelência em cada detalhe</h2>
+          <p class="mt-4 max-w-2xl text-slate-300">A Barbearia Exemplo combina estrutura premium com atendimento personalizado, criando uma experiência única para clientes exigentes.</p>
+          <div class="mt-10 grid gap-6 sm:grid-cols-2">
+            <div data-aos="fade-up" data-aos-duration="900" class="glass-panel rounded-3xl border border-gold/20 p-6 shadow-[0_20px_45px_rgba(0,0,0,0.35)]">
+              <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-900 text-gold">🚗</div>
+              <h3 class="mt-5 text-xl font-semibold text-white">Estacionamento Grátis</h3>
+              <p class="mt-3 text-slate-300">Acesso direto para clientes do Ponto Exemplo.</p>
+            </div>
+            <div data-aos="fade-up" data-aos-duration="900" data-aos-delay="80" class="glass-panel rounded-3xl border border-gold/20 p-6 shadow-[0_20px_45px_rgba(0,0,0,0.35)]">
+              <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-900 text-gold">❄️</div>
+              <h3 class="mt-5 text-xl font-semibold text-white">Ambiente Climatizado</h3>
+              <p class="mt-3 text-slate-300">Clima controlado para máximo conforto enquanto você relaxa.</p>
+            </div>
+            <div data-aos="fade-up" data-aos-duration="900" data-aos-delay="160" class="glass-panel rounded-3xl border border-gold/20 p-6 shadow-[0_20px_45px_rgba(0,0,0,0.35)]">
+              <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-900 text-gold">✨</div>
+              <h3 class="mt-5 text-xl font-semibold text-white">Produtos Premium</h3>
+              <p class="mt-3 text-slate-300">Linha selecionada para acabamento sofisticado e cuidado superior.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="agendar" class="glass-panel rounded-[36px] border border-gold/20 p-8 shadow-[0_35px_90px_rgba(0,0,0,0.45)]">
+          <p class="text-sm uppercase tracking-[0.35em] text-gold">Pré-Agendamento</p>
+          <h3 class="mt-4 text-3xl font-cinzel font-semibold text-white">Reserve seu horário</h3>
+          <p class="mt-4 text-slate-300">Sem banco de dados. Preencha, gere seu protocolo e confirme pelo WhatsApp.</p>
+          <form id="bookingForm" class="mt-8 space-y-6">
+            <div>
+              <label class="text-sm uppercase tracking-[0.25em] text-slate-400" for="clientName">Nome</label>
+              <input id="clientName" type="text" required placeholder="Seu nome completo" class="mt-3 w-full rounded-3xl border border-slate-700 bg-slate-950 px-5 py-4 text-slate-100 outline-none transition focus:border-gold/60 focus:ring-2 focus:ring-gold/10" />
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2">
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-slate-400" for="serviceSelect">Serviço</label>
+                <select id="serviceSelect" required class="mt-3 w-full rounded-3xl border border-slate-700 bg-slate-950 px-5 py-4 text-slate-100 outline-none transition focus:border-gold/60 focus:ring-2 focus:ring-gold/10">
+                  <option value="Corte Masculino (45min)">Corte Masculino (45min)</option>
+                  <option value="Barba Terapia (30min)">Barba Terapia (30min)</option>
+                  <option value="Combo Exemplo (75min)">Combo Exemplo (75min)</option>
+                  <option value="Acabamento (15min)">Acabamento (15min)</option>
+                  <option value="Sobrancelha (15min)">Sobrancelha (15min)</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-slate-400" for="barberSelect">Profissional</label>
+                <select id="barberSelect" required class="mt-3 w-full rounded-3xl border border-slate-700 bg-slate-950 px-5 py-4 text-slate-100 outline-none transition focus:border-gold/60 focus:ring-2 focus:ring-gold/10">
+                  <option value="Profissional 1">Profissional 1</option>
+                  <option value="Profissional 2">Profissional 2</option>
+                  <option value="Profissional 3">Profissional 3</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2">
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-slate-400" for="dateInput">Data</label>
+                <input id="dateInput" type="date" required class="mt-3 w-full rounded-3xl border border-slate-700 bg-slate-950 px-5 py-4 text-slate-100 outline-none transition focus:border-gold/60 focus:ring-2 focus:ring-gold/10" />
+              </div>
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-slate-400" for="timeSelect">Horário</label>
+                <select id="timeSelect" required class="mt-3 w-full rounded-3xl border border-slate-700 bg-slate-950 px-5 py-4 text-slate-100 outline-none transition focus:border-gold/60 focus:ring-2 focus:ring-gold/10"></select>
+              </div>
+            </div>
+            <div>
+              <button type="submit" class="btn-gold w-full rounded-full px-6 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-950 transition hover:-translate-y-1">Enviar Reserva</button>
+            </div>
+            <p id="bookingHelp" class="text-sm text-slate-400">Horários disponíveis de Seg-Sáb 08h-21h e Dom 09h-14h30. Agendamentos com menos de 1h de antecedência são bloqueados.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 bg-slate-950/95 py-12">
+    <div class="mx-auto max-w-7xl px-6 md:px-10">
+      <div class="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+        <div>
+          <p class="text-sm uppercase tracking-[0.35em] text-gold">Trust</p>
+          <h3 class="mt-4 text-3xl font-cinzel font-semibold text-white">Barbearia Exemplo</h3>
+          <p class="mt-4 max-w-xl text-slate-300">Confiança, sofisticação e atendimento premium para clientes que exigem o melhor.</p>
+        </div>
+        <div class="grid gap-4 text-sm text-slate-300 sm:grid-cols-2">
+          <div>
+            <p class="font-semibold text-white">CNPJ</p>
+            <p>00.000.000/0000-00</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Endereço</p>
+            <p>Localização Exemplo, Cidade Exemplo</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Horários</p>
+            <p>Seg-Sáb 08h-21h | Dom 09h-14h30</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Contato</p>
+            <p><a href="https://wa.me/5541987864329?text=Quero%20ver%20os%20pre%C3%A7os%20de%20sites%20e%20seus%20tipos." target="_blank" class="text-gold hover:text-white">WhatsApp</a> · <a href="https://www.instagram.com" target="_blank" class="text-gold hover:text-white">Instagram</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-slate-800 pt-6 text-center text-xs uppercase tracking-[0.24em] text-slate-500">© 2026 Barbearia Exemplo - Inspiração premium para Cidade Exemplo.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-1c8QA8BfMB4dIYhF/yu8o/Nt3W9q6a2dxhV/7HbbxTG3h7TknZdGjHxM2uM2eo93pBlZzEy2eCuqWvUqYdJfRw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
